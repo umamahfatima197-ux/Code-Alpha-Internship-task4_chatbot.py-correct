@@ -1,5 +1,5 @@
 while True:
-    user_input = input("\nYou: ").strip()
+    user_input = input("\nYou: ").strip().lower() 
 
     if user_input == "hello":
         print("Bot: Hi there! How can I assist you today?")
